@@ -57,7 +57,7 @@ We have collected links to good articles to read if you would like to know more 
 
 - [Launch a FAST channel in minutes with open source:](https://youtu.be/HptKU7xwnEY?feature=shared) In this tutorial Jonas Birmé VP R&D Eyevinn Technology describes how to launch a FAST channel based on open source software.
 
-- [FAST Channel Engine:](https://app.osaas.io/browse/channel-engine) Based on VOD2Live Technology you can generate a numerous amounts of FAST channels with a fraction of energy consumption compared to live transcoded FAST channels
+- [FAST Channel Engine:](https://www.liivo.ai/service/channel-engine.html) Based on VOD2Live Technology you can generate a numerous amounts of FAST channels with a fraction of energy consumption compared to live transcoded FAST channels
 
 - [Enable server-side ad-insertion in a FAST channel:](https://youtu.be/PFXUYD7bi84?feature=shared) In this tutorial Jonas Birmé VP R&D Eyevinn Technology describes how to connect a FAST channel launched in last episode with a server-side ad-inserter and an ad-server.
 
